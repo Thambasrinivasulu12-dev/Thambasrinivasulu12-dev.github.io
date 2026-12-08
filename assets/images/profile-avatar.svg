@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="480" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b18"/>
+      <stop offset="55%" stop-color="#0f1736"/>
+      <stop offset="100%" stop-color="#1e1042"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 110) rotate(45) scale(230)">
+      <stop stop-color="#6366f1" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 360) rotate(135) scale(230)">
+      <stop stop-color="#a855f7" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="120" y1="90" x2="360" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="suitGrad" x1="240" y1="275" x2="240" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="240" y1="280" x2="240" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="480" rx="36" fill="url(#cardBg)"/>
+  <rect width="480" height="480" rx="36" fill="url(#glow1)"/>
+  <rect width="480" height="480" rx="36" fill="url(#glow2)"/>
+
+  <!-- Subtle engineering grid -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="480"/>
+    <line x1="160" y1="0" x2="160" y2="480"/>
+    <line x1="240" y1="0" x2="240" y2="480"/>
+    <line x1="320" y1="0" x2="320" y2="480"/>
+    <line x1="400" y1="0" x2="400" y2="480"/>
+    <line x1="0" y1="80" x2="480" y2="80"/>
+    <line x1="0" y1="160" x2="480" y2="160"/>
+    <line x1="0" y1="240" x2="480" y2="240"/>
+    <line x1="0" y1="320" x2="480" y2="320"/>
+    <line x1="0" y1="400" x2="480" y2="400"/>
+  </g>
+
+  <!-- Orbit rings -->
+  <circle cx="240" cy="235" r="168" stroke="url(#accentGrad)" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <circle cx="240" cy="235" r="142" stroke="#818cf8" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Head & shoulders professional silhouette -->
+  <g>
+    <!-- Neck -->
+    <rect x="216" y="232" width="48" height="58" rx="18" fill="#334155"/>
+    <!-- Shoulders / Blazer -->
+    <path d="M98 468C104 358 158 302 240 302C322 302 376 358 382 468H98Z" fill="url(#suitGrad)" stroke="#475569" stroke-opacity="0.4" stroke-width="1.5"/>
+    <!-- Collar / Shirt V -->
+    <path d="M198 304L240 386L282 304L262 292H218L198 304Z" fill="url(#shirtGrad)"/>
+    <!-- Tie / Accent -->
+    <path d="M233 312H247L252 365L240 388L228 365L233 312Z" fill="url(#accentGrad)"/>
+    <!-- Lapels -->
+    <path d="M198 304L174 365L215 396L240 388L198 304Z" fill="#0f172a"/>
+    <path d="M282 304L306 365L265 396L240 388L282 304Z" fill="#0f172a"/>
+    <!-- Head -->
+    <rect x="180" y="122" width="120" height="142" rx="58" fill="#475569" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+    <!-- Hairline / stylized crown -->
+    <path d="M178 176C178 134 205 110 240 110C275 110 302 134 302 176C285 154 265 148 240 148C215 148 195 154 178 176Z" fill="#1e293b"/>
+    <!-- Subtle face geometry -->
+    <circle cx="218" cy="190" r="5" fill="#e2e8f0" fill-opacity="0.65"/>
+    <circle cx="262" cy="190" r="5" fill="#e2e8f0" fill-opacity="0.65"/>
+    <path d="M222 224C231 232 249 232 258 224" stroke="#e2e8f0" stroke-opacity="0.65" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Floating tech badges -->
+  <g>
+    <rect x="34" y="42" width="132" height="36" rx="18" fill="#0f172a" fill-opacity="0.9" stroke="#6366f1" stroke-opacity="0.6"/>
+    <circle cx="54" cy="60" r="5" fill="#22c55e"/>
+    <text x="68" y="65" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">ECE &apos;26 Graduate</text>
+
+    <rect x="322" y="388" width="126" height="36" rx="18" fill="#0f172a" fill-opacity="0.9" stroke="#a855f7" stroke-opacity="0.6"/>
+    <text x="342" y="411" fill="#e9d5ff" font-family="Consolas, monospace" font-size="13" font-weight="700">&lt;Python /&gt;</text>
+  </g>
+
+  <!-- Subtle instruction note at bottom -->
+  <rect x="115" y="436" width="250" height="24" rx="12" fill="#020617" fill-opacity="0.75"/>
+  <text x="240" y="452" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Replace with assets/images/profile.jpg</text>
+</svg>

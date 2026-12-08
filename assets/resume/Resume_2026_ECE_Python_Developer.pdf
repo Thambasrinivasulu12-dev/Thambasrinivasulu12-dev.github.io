@@ -1,0 +1,115 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2030 >>
+stream
+BT
+/F2 18 Tf
+1 0 0 1 54 750 Tm
+(YOUR NAME \(Placeholder Resume\)) Tj
+/F1 10 Tf
+1 0 0 1 54 724 Tm
+(B.Tech ECE \(2026\) | Python Developer | Software Developer | IT Support) Tj
+/F1 9 Tf
+1 0 0 1 54 708 Tm
+(Email: your.email@example.com  |  GitHub: github.com/your-username) Tj
+/F1 9 Tf
+1 0 0 1 54 693 Tm
+(LinkedIn: linkedin.com/in/your-profile) Tj
+/F1 8 Tf
+1 0 0 1 54 678 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 660 Tm
+(CAREER OBJECTIVE) Tj
+/F1 10 Tf
+1 0 0 1 54 640 Tm
+(2026 B.Tech Electronics and Communication Engineering graduate seeking) Tj
+/F1 10 Tf
+1 0 0 1 54 624 Tm
+(entry-level roles in Python Development, Software Development, and IT Support.) Tj
+/F1 8 Tf
+1 0 0 1 54 608 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 590 Tm
+(EDUCATION) Tj
+/F2 10 Tf
+1 0 0 1 54 570 Tm
+(B.Tech in Electronics and Communication Engineering \(ECE\) - 2026) Tj
+/F1 10 Tf
+1 0 0 1 54 552 Tm
+(Siddharth Institute of Engineering and Technology) Tj
+/F1 8 Tf
+1 0 0 1 54 536 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 518 Tm
+(TECHNICAL SKILLS) Tj
+/F1 10 Tf
+1 0 0 1 54 498 Tm
+(Languages & Frameworks: Python, Django, SQL, HTML, CSS) Tj
+/F1 10 Tf
+1 0 0 1 54 482 Tm
+(Tools & Productivity: Git, GitHub, Microsoft Excel, SQLite) Tj
+/F1 8 Tf
+1 0 0 1 54 466 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 448 Tm
+(PROJECTS) Tj
+/F2 10 Tf
+1 0 0 1 54 428 Tm
+(1. StockPulse IMS - Inventory Management System \(Python, Django, SQLite\)) Tj
+/F1 9 Tf
+1 0 0 1 54 410 Tm
+(- Role-based access control \(Admin/Staff\), product & supplier CRUD, CSV reports.) Tj
+/F1 9 Tf
+1 0 0 1 54 395 Tm
+(- Atomic purchase/sales order stock transactions and Chart.js dashboard.) Tj
+/F2 10 Tf
+1 0 0 1 54 380 Tm
+(2. JobConnect - Online Job Application Portal \(Python, Django, JS, SQLite\)) Tj
+/F1 9 Tf
+1 0 0 1 54 362 Tm
+(- Candidate profiles, PDF/DOCX resume upload, multi-filter job search.) Tj
+/F1 9 Tf
+1 0 0 1 54 347 Tm
+(- Duplicate-safe job applications, status tracking, and admin console.) Tj
+/F1 8 Tf
+1 0 0 1 54 332 Tm
+() Tj
+/F2 9 Tf
+1 0 0 1 54 314 Tm
+(NOTE: Replace this placeholder PDF at assets/resume/ with your actual resume.) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2478
+%%EOF

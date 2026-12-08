@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070a15"/>
+      <stop offset="100%" stop-color="#141432"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="16" fill="url(#bg2)"/>
+
+  <!-- Window Header -->
+  <rect width="800" height="38" rx="16" fill="#0d1326"/>
+  <rect y="20" width="800" height="18" fill="#0d1326"/>
+  <circle cx="24" cy="19" r="5.5" fill="#ef4444"/>
+  <circle cx="44" cy="19" r="5.5" fill="#f59e0b"/>
+  <circle cx="64" cy="19" r="5.5" fill="#22c55e"/>
+  <rect x="240" y="9" width="320" height="20" rx="10" fill="#17203d"/>
+  <text x="400" y="23" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">127.0.0.1:8000 — JobConnect Portal</text>
+
+  <!-- Portal Top Navbar -->
+  <rect x="20" y="52" width="760" height="50" rx="12" fill="#111936" stroke="#253256"/>
+  <text x="42" y="82" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Job<tspan fill="#a855f7">Connect</tspan></text>
+  <text x="220" y="82" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12">Browse Jobs</text>
+  <text x="320" y="82" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">My Applications</text>
+  <text x="445" y="82" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Resume Vault</text>
+  <rect x="652" y="64" width="110" height="26" rx="13" fill="url(#pill)"/>
+  <text x="707" y="81" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Profile: 95%</text>
+
+  <!-- Search Filter Bar -->
+  <rect x="20" y="116" width="760" height="54" rx="12" fill="#0e152d" stroke="#253256"/>
+  <rect x="34" y="128" width="230" height="30" rx="8" fill="#182244"/>
+  <text x="48" y="147" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Search: Python, Django, SQL...</text>
+  <rect x="276" y="128" width="170" height="30" rx="8" fill="#182244"/>
+  <text x="290" y="147" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Location: Bengaluru / Remote</text>
+  <rect x="458" y="128" width="170" height="30" rx="8" fill="#182244"/>
+  <text x="472" y="147" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Type: Entry-Level / Full-Time</text>
+  <rect x="642" y="128" width="124" height="30" rx="8" fill="#4f46e5"/>
+  <text x="704" y="147" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Filter Jobs</text>
+
+  <!-- Left: Job Cards -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <!-- Job Card 1 -->
+    <rect x="20" y="186" width="464" height="140" rx="12" fill="#111936" stroke="#313f6b"/>
+    <text x="40" y="216" fill="#f8fafc" font-size="15" font-weight="700">Junior Python &amp; Django Developer</text>
+    <text x="40" y="236" fill="#a5b4fc" font-size="12">CloudScale Systems • Bengaluru (Hybrid)</text>
+    <rect x="378" y="200" width="88" height="24" rx="12" fill="#22c55e" fill-opacity="0.16"/>
+    <text x="422" y="216" text-anchor="middle" fill="#4ade80" font-size="10.5" font-weight="600">Fresher Role</text>
+
+    <rect x="40" y="254" width="66" height="22" rx="6" fill="#1e293b"/>
+    <text x="73" y="269" text-anchor="middle" fill="#cbd5e1" font-size="10.5">Python</text>
+    <rect x="114" y="254" width="66" height="22" rx="6" fill="#1e293b"/>
+    <text x="147" y="269" text-anchor="middle" fill="#cbd5e1" font-size="10.5">Django</text>
+    <rect x="188" y="254" width="56" height="22" rx="6" fill="#1e293b"/>
+    <text x="216" y="269" text-anchor="middle" fill="#cbd5e1" font-size="10.5">SQL</text>
+
+    <rect x="356" y="282" width="110" height="30" rx="8" fill="url(#pill)"/>
+    <text x="411" y="301" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="600">Apply Now</text>
+    <text x="40" y="302" fill="#64748b" font-size="11">Posted 2 days ago • Resume attached</text>
+
+    <!-- Job Card 2 -->
+    <rect x="20" y="342" width="464" height="140" rx="12" fill="#111936" stroke="#253256"/>
+    <text x="40" y="372" fill="#f8fafc" font-size="15" font-weight="700">Associate Software &amp; IT Support Engineer</text>
+    <text x="40" y="392" fill="#a5b4fc" font-size="12">NexaTech Services • Hyderabad</text>
+    <rect x="378" y="356" width="88" height="24" rx="12" fill="#38bdf8" fill-opacity="0.16"/>
+    <text x="422" y="372" text-anchor="middle" fill="#38bdf8" font-size="10.5" font-weight="600">2026 Batch</text>
+
+    <rect x="40" y="410" width="66" height="22" rx="6" fill="#1e293b"/>
+    <text x="73" y="425" text-anchor="middle" fill="#cbd5e1" font-size="10.5">SQL</text>
+    <rect x="114" y="410" width="74" height="22" rx="6" fill="#1e293b"/>
+    <text x="151" y="425" text-anchor="middle" fill="#cbd5e1" font-size="10.5">IT Support</text>
+    <rect x="196" y="410" width="68" height="22" rx="6" fill="#1e293b"/>
+    <text x="230" y="425" text-anchor="middle" fill="#cbd5e1" font-size="10.5">Git</text>
+
+    <rect x="356" y="438" width="110" height="30" rx="8" fill="#1e293b" stroke="#4f46e5"/>
+    <text x="411" y="457" text-anchor="middle" fill="#c7d2fe" font-size="11" font-weight="600">View Details</text>
+    <text x="40" y="458" fill="#64748b" font-size="11">Duplicate-safe • 1-Click Profile Apply</text>
+  </g>
+
+  <!-- Right: Application Tracker -->
+  <rect x="502" y="186" width="278" height="296" rx="12" fill="#111936" stroke="#253256"/>
+  <text x="522" y="216" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Application Status Tracker</text>
+  <text x="522" y="234" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Live pipeline &amp; recruiter updates</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    <rect x="522" y="254" width="238" height="58" rx="10" fill="#0d142b" stroke="#1e293b"/>
+    <text x="536" y="276" fill="#f1f5f9" font-weight="600">Python Backend Intern</text>
+    <rect x="536" y="286" width="90" height="18" rx="9" fill="#22c55e" fill-opacity="0.2"/>
+    <text x="581" y="299" text-anchor="middle" fill="#4ade80" font-size="10" font-weight="600">Shortlisted</text>
+
+    <rect x="522" y="324" width="238" height="58" rx="10" fill="#0d142b" stroke="#1e293b"/>
+    <text x="536" y="346" fill="#f1f5f9" font-weight="600">Junior Software Engineer</text>
+    <rect x="536" y="356" width="104" height="18" rx="9" fill="#6366f1" fill-opacity="0.25"/>
+    <text x="588" y="369" text-anchor="middle" fill="#a5b4fc" font-size="10" font-weight="600">Under Review</text>
+
+    <rect x="522" y="394" width="238" height="68" rx="10" fill="#0d142b" stroke="#1e293b"/>
+    <text x="536" y="416" fill="#f1f5f9" font-weight="600">Saved Resume (PDF)</text>
+    <text x="536" y="436" fill="#94a3b8" font-size="10.5">Candidate_Resume_2026.pdf</text>
+    <text x="536" y="452" fill="#a855f7" font-size="10.5">Validated • Max 5 MB</text>
+  </g>
+</svg>
